@@ -1,0 +1,13 @@
+[project]
+name = "erp-agents-mcp-demo"
+version = "0.1.0"
+description = "Multi-agent ERP assistant over a read-only MCP server, with an evaluation set. All data is invented."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
